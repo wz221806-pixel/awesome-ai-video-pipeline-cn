@@ -134,6 +134,7 @@
 | [ClipForge](https://github.com/xixihhhh/clipforge) | ![](https://img.shields.io/github/stars/xixihhhh/clipforge?style=flat-square) | ✅ 可自部署 | ClipForge（原『带货剪手』/ daihuo-jianshou）：开源 AI 带货短视频神器——上传一张商品图，AI 自动提炼卖点 + 写种草脚本 + 锁定商品原图不变形 + 配画面/配音/字幕，一键产出抖音小店 / 快手 / 小红书 / TikTok Shop 卖货短视频。0 成本批量出片、开源无水印、本地自部署。也支持一句话主题成片。 |
 | [daihuo-jianshou (xixihhhh)](https://github.com/xixihhhh/daihuo-jianshou) | ![](https://img.shields.io/github/stars/xixihhhh/daihuo-jianshou?style=flat-square) | ✅ 可自部署 | AI 电商带货视频生成工具 — 上传商品图自动生成抖音/快手/小红书带货短视频，AI 脚本+生图+合成一条龙，支持 Seedance 2.0 / GPT Image 2 / Kling 3.0 / Veo 3 等模型。（与 ClipForge 同作者，ClipForge 为其后续更名版本） |
 | [Shopro-AI](https://github.com/wyxpro/Shopro-AI) | ![](https://img.shields.io/github/stars/wyxpro/Shopro-AI?style=flat-square) | ✅ 可自部署 | 一款专门解决抖音/TikTok/快手/小红书电商商家在短视频营销中“痛点”的平台。通过「商品信息输入/URL 卖点提取 ➔ AI 智能脚本生成 ➔ 数字人选择与克隆 ➔ 多语言智能翻译 ➔ 分镜编辑 ➔ 素材混剪 ➔ 视频异步合成 ➔ 多平台一键发布」的完整 Agent 端到端闭环，帮助商家以极低成本快速产出高转化潜力的带货视频。 |
+| [KlingMCP](https://github.com/AceDataCloud/KlingMCP) | ![](https://img.shields.io/github/stars/AceDataCloud/KlingMCP?style=flat-square) | 开源客户端，云端按量计费 | 将商品图和标题交给可灵商品视频工具，通过 Ace Data Cloud 按任务编号查回结果，另支持分镜和视频延长。 |
 
 ---
 
